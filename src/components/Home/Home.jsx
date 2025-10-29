@@ -46,20 +46,12 @@ const Home = () => {
           <a href="#projects" className="primary-button">
             See My Projects <ChevronRightIcon className="btn-icon" />
           </a>
-          <a
-            className="secondary-button"
-            href="/Resume_Portfolio.pdf"
-            target="_blank"
-            aria-label="Resume"
-            rel="noopener noreferrer"
-          >
-            Download Resume <FileDownloadIcon className="btn-icon" />
-          </a>
+          
         </div>
         <div className="home-content-links">
           <motion.a
             className="gmail"
-            href="mailto:rkm.rahulkmishra@gmail.com"
+            href="https://mail.google.com/mail/u/0/#inbox"
             aria-label="Email"
             target="_blank"
             rel="noopener noreferrer"
@@ -71,7 +63,7 @@ const Home = () => {
           </motion.a>
           <motion.a
             className="github"
-            href="https://github.com/TheCyberAtom"
+            href="https://github.com/charles-cast"
             aria-label="github profile"
             target="_blank"
             rel="noopener noreferrer"
@@ -83,7 +75,7 @@ const Home = () => {
           </motion.a>
           <motion.a
             className="linkedin"
-            href="https://www.linkedin.com/in/thecyberatom/"
+            href="https://www.linkedin.com/feed/"
             aria-label="github profile"
             target="_blank"
             rel="noopener noreferrer"

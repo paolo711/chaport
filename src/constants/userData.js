@@ -1,8 +1,8 @@
-import SRMImg from "../assets/srm.svg";
+import SRMImg from "../assets/cha.png";
 import TCSImg from "../assets/tcs.svg";
 import WissenImg from "../assets/wissen.png"
-import PortfolioImg from "../assets/portfolio.jpeg";
-import TasteTroopImg from "../assets/tastetroop.jpeg";
+import PortfolioImg from "../assets/davoice.png";
+import TasteTroopImg from "../assets/ani.png";
 import ReactIcon from "../assets/React.svg";
 import JavaScriptIcon from "../assets/JavaScript.svg";
 import JavaIcon from "../assets/Java.svg";
@@ -16,19 +16,19 @@ import NextJsIcon from "../assets/Next.js.svg";
 import NodeJsIcon from "../assets/Node.js.svg";
 
 export const userData = {
-  name: "Rahul Kumar Mishra",
-  location: "Delhi, India",
+  name: "Charles Castillano",
+  location: "Philippines",
   role: "Web Developer",
   role_desc:
-    "Hi, I'm Rahul Mishra. A dedicated frontend professional exploring backend technologies to build robust, full-stack websites.",
+    "Hello! I'm Charles Castillano, A software developer who specializes in Front End developing also a UX Researcher and has familiarity in Back End.",
   socials: {
-    linkedin: "https://www.linkedin.com/in/thecyberatom/",
-    github: "https://github.com/TheCyberAtom",
-    email: "rkm.rahulkmishra@gmail.com",
+    linkedin: "https://www.linkedin.com/feed/",
+    github: "https://github.com/charles-cast",
+    email: "https://mail.google.com/mail/u/0/#inbox",
   },
   skillsData: {
     title: "My Tech Stack",
-    desc: "I'm proficient in a range of modern technologies that empower me to build highly functional solutions.",
+    desc: "I'm mainly shines in front end developing but also interested in some other areas.",
     technologies: [
       // Programming Languages
       {
@@ -37,18 +37,8 @@ export const userData = {
         type: "Programming Language",
         image: JavaScriptIcon,
       },
-      {
-        id: 2,
-        name: "TypeScript",
-        type: "Programming Language",
-        image: TypeScriptIcon,
-      },
-      {
-        id: 3,
-        name: "Java",
-        type: "Programming Language",
-        image: JavaIcon,
-      },
+      
+      
 
       // Libraries and Frameworks
       {
@@ -63,12 +53,7 @@ export const userData = {
         type: "React Framework",
         image: NextJsIcon,
       },
-      {
-        id: 6,
-        name: "Spring Boot",
-        type: "Java Framework",
-        image: SpringBootIcon,
-      },
+     
 
       // Styling and CSS Frameworks
       {
@@ -108,76 +93,47 @@ export const userData = {
     ],
   },
   experienceData: {
-    title: "Experience",
-    desc: "A glimpse into my academic and profesional experience, shaping my growth in the tech world.",
-    exp: [
-      {
-        id: 1,
-        title: "Software Developer",
-        company: "Wissen Technology",
-        location: "Bengaluru, India",
-        year: "Feb 2025 - Present",
-        role: "Driving frontend architecture and design decisions of scalable web applications using React. I have introduced best practices for code maintainability, integrated enterprise-grade authentication and authorization, and mentored junior developers to uplift overall team capability and performance. Additionally, I contributed to backend development by implementing RESTful APIs in Java, Spring Boot.",
-        image: WissenImg,
-      },
-      {
-        id: 2,
-        title: "React Developer",
-        company: "Tata Consultancy Services",
-        location: "Bengaluru, India",
-        year: "Jul 2023 - Jan 2025",
-        role: "Actively mentored junior developers, conducted code reviews and introduced performance optimizations. I also ensured on-time delivery of projects while enhancing security through Microsoft Authentication Library integration and optimizing performance by developing reusable components.",
-        image: TCSImg,
-      },
-      {
-        id: 3,
-        title: "Frontend Developer",
-        company: "Tata Consultancy Services",
-        location: "Bengaluru, India",
-        year: "Jul 2021 - Jun 2023",
-        role: "I developed an admin dashboard to streamline data visualization, significantly reduced turnaround time, and enhanced application performance while creating user-friendly tools and improving engagement through real-time notifications.",
-        image: TCSImg,
-      },
-    ],
+    title: "Education",
+    desc: "A glimpse into my academic experience, shaping my growth in the tech world.",
+    exp: [],
     edu: [
       {
         id: 1,
-        degree: "Bachelor of Technology in Computer Science and Engineering",
-        institution: "SRM Institute of Science and Technology",
-        year: "Jul 2017 - May 2021",
+        degree: "Bachelor of Science in Information Technology",
+        institution: "Western Institute of Technology",
+        year: "June 2023 -  2026(expected)",
         image: SRMImg,
       },
     ],
   },
   projectsData: {
-    title: "Personal Projects",
+    title: "Personal/Team Projects",
     desc: "Code-Powered Designs in Action",
     projects: [
       {
         id: 1,
-        name: "TasteTroop",
+        name: "ANISAVE",
         description:
-          "A Restaurant website to explore menu and order food items.",
+          "A agriculture products real time tracker to help farmers sell their goods.",
         techStack: [
           "JavaScript",
           "React",
-          "React Router",
-          "Node Js",
-          "Express",
-          "MongoDB",
+          "Supabase",
+          "Tailwind CSS",
+          "Figma",
+          ,
         ],
         image: TasteTroopImg,
-        github: "https://github.com/TheCyberAtom/TasteTroop",
-        website: "https://tastetroop.onrender.com/",
+   
+        website: "https://anisave.vercel.app/landing",
       },
       {
         id: 2,
-        name: "Portfolio V1",
-        description: "A personal portfolio to showcase my projects and skills.",
-        techStack: ["JavaScript", "React", "CSS", "GSAP", "Netlify"],
+        name: "DAVOICE",
+        description: "A school feedback system that allows student and staffs to voice out their concerns.",
+        techStack: ["Figma"],
         image: PortfolioImg,
-        github: "https://github.com/TheCyberAtom/My-PortFolio",
-        website: "https://thecyberatom-v1.netlify.app/",
+        website: "https://www.figma.com/design/IVKCZ14HB71CIGtx8yDybR/Davoice?node-id=21-2&p=f&t=u8AfTrdeOciAb0c6-0",
       },
     ],
   },

@@ -52,12 +52,7 @@ const Navbar = () => {
               <p>About</p>
             </a>
           </li>
-          <li className="navbar-item">
-            <a href="#expedu">
-              <BusinessCenterIcon className="icon" />
-              <p>Experience</p>
-            </a>
-          </li>
+         
           <li className="navbar-item">
             <a href="#projects">
               <LaptopMacIcon className="icon" />
