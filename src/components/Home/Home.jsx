@@ -6,6 +6,7 @@ import FileDownloadIcon from "@mui/icons-material/FileDownload";
 import EmailIcon from "@mui/icons-material/Email";
 import { motion } from "framer-motion";
 import { userData } from "../../constants/userData";
+import cha from "../../assets/profile.png";
 import "./Home.css";
 
 const Home = () => {
@@ -42,6 +43,7 @@ const Home = () => {
             <p>{userData.role_desc}</p>
           </div>
         </div>
+        <img src={cha} alt="Charles Cast - Portfolio" className="home-image" />
         <div className="home-content-buttons">
           <a href="#projects" className="primary-button">
             See My Projects <ChevronRightIcon className="btn-icon" />
